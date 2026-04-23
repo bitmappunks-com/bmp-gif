@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Node
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+
+# Local tooling
+.claude/settings.local.json
+
+# Generated review artifacts (reproducible via batch-apply.py + build-contact-sheet.py)
+eye-anim-out/
